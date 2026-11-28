@@ -19,7 +19,7 @@
 ### Version
 
 <!-- AGE-VERSION:START -->
-**v26.0.19**
+**v26.0.20**
 <!-- AGE-VERSION:END -->
 
 >🎂
